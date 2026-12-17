@@ -1,0 +1,155 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page Background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Music Container */
+.music-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+h1 {
+    color: #333;
+    margin-bottom: 8px;
+    font-size: 26px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Album Artwork */
+.album-art {
+    margin-bottom: 20px;
+}
+
+.album-art img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Song Details */
+.song-details h2 {
+    color: #333;
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.song-details p {
+    color: #888;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Progress Section */
+.progress-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.progress-section span {
+    color: #555;
+    font-size: 12px;
+    min-width: 35px;
+}
+
+/* Range Inputs */
+input[type="range"] {
+    flex: 1;
+    cursor: pointer;
+    accent-color: #764ba2;
+}
+
+/* Music Controls */
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.controls button {
+    border: none;
+    background: transparent;
+    color: #764ba2;
+    font-size: 28px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.controls button:hover {
+    transform: scale(1.2);
+}
+
+#playBtn {
+    background: #764ba2;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 25px;
+}
+
+/* Volume Section */
+.volume-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.volume-section button {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.volume-section input {
+    max-width: 130px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 400px) {
+    .music-container {
+        padding: 20px;
+    }
+
+    .album-art img {
+        width: 180px;
+        height: 180px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
